@@ -9,7 +9,7 @@ This repository implements one practical slice of the larger synchronization pro
 - CRUD decisioning from preconfigured triggers
 - schema validation, transformation, idempotency, conflict handling, retrying, and rate limiting
 
-I kept the scope intentionally small and realistic for a take-home. The code focuses on one entity, `contact`, and one important piece of the system: taking a single change event and turning it into the right write on the target system.
+The code focuses on one entity, `contact`, and one important piece of the system: taking a single change event and turning it into the right write on the target system.
 
 ## Design Summary
 
@@ -45,9 +45,9 @@ A production version would typically include:
 - real CRM API clients
 - worker processes scaling horizontally
 
-## What Is Implemented In This Take-Home
+## What Is Implemented In This
 
-For the take-home, I intentionally did not implement a real Kafka setup.
+I intentionally did not implement a real Kafka setup.
 
 Instead:
 
