@@ -1,0 +1,10 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "record-sync-python-exercise"
+version = "1.0.0"
+description = "Standalone Python take-home exercise for record synchronization"
+requires-python = ">=3.9"
+
